@@ -1,0 +1,19 @@
+{
+  "name": "todo-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "app"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace app\"",
+    "server": "npm run dev --workspace server",
+    "client": "npm run dev --workspace app",
+    "build": "npm run build --workspace app",
+    "start": "npm run start --workspace server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
