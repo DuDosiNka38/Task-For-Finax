@@ -80,7 +80,7 @@ Finax/
 
 ```
 git clone <repository-url>
-cd Finax
+cd Task-For-Finax
 ```
 
 ### 2. Install dependencies
